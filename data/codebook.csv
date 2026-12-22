@@ -1,0 +1,22 @@
+table,column,meaning,values
+regions,region_id,LGA number (key),
+regions,lga_name,Name of the Local Government Area,
+strata,stratum_id,Stratum number (key),
+strata,region_id,LGA the stratum belongs to,
+strata,residence,Urban or rural part of the LGA,Urban; Rural
+households,hh_id,Household number. It should appear once,
+households,ea_id,Enumeration area,
+households,stratum_id,Stratum the household was selected in,
+households,hh_weight,How many households in the country this one represents,
+households,hh_size,Number of usual members,
+households,head_sex,Sex of the household head,Male; Female
+households,head_age,Age of the household head,
+members,person_id,Person number (key),
+members,hh_id,Household the person belongs to,
+members,line_no,Position on the household list,
+members,relationship,Relationship to the household head,Head; Spouse; Child; Other relative; Non-relative
+members,sex,Sex,Male; Female
+members,age,Age in completed years,
+members,attends_school,Attends school now. Asked at ages 6 to 17; empty for others,Yes; No
+members,literate,Can read and write. Asked from age 15; empty for others,Yes; No
+members,employed,Worked in the last week. Asked at ages 15 to 64; empty for others,Yes; No
