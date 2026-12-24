@@ -32,39 +32,33 @@ These figures differ from those in the other projects, because this is a differe
 
 ## What you need
 
-**DB Browser for SQLite**, which is free for Windows, Mac and Linux: [sqlitebrowser.org](https://sqlitebrowser.org)
+- **DB Browser for SQLite**, version 3.13 or newer. It is free for Windows, Mac and Linux: [sqlitebrowser.org/dl](https://sqlitebrowser.org/dl/)
+- **Excel**, for one chart
+
+You need a little SQL: `SELECT`, `WHERE`, `GROUP BY` and `JOIN`. You do not have to write long queries. The script gives you the queries with gaps, and you fill them in.
 
 ## How to start
 
-1. Click the green **Code** button above, then **Download ZIP**. Unzip the file.
-2. In DB Browser, choose **Open Database** and pick `data/households.db`.
-3. Go to the **Execute SQL** tab and open `profile.sql`.
-4. Select one block at a time and run it. Begin with the worked example.
-5. Save your script often. Click **Write Changes** to keep your views in the database.
+**Open [STEPS.md](STEPS.md) and follow it.** For each step it tells you what to do and what you should see. The script `profile.sql` checks your answers and says **Correct** or **Not right yet**.
 
-## Your tasks
+## Your ten tasks
 
-The script `profile.sql` guides you through each one.
-
-1. **Find the problems:** households entered more than once, and people whose household does not exist.
-2. **Make clean versions** without changing the original tables.
-3. **Household size** by LGA.
-4. **Age and sex** by LGA.
-5. **School attendance and literacy** by LGA.
-6. **Weighted and unweighted results** side by side, with an explanation of the difference.
-7. **Rank the LGAs** on two indicators.
-8. **Your own question.**
-
-Then write a two-page note in `outputs/household_note.md`, with one table and one chart. To make the chart, copy a result into Excel or export it from DB Browser as a CSV file.
-
-**Check yourself:** 57% of households are urban when you use the weights, but only 40% when you do not.
+1. Look at the tables.
+2. Find the problems: repeated households, and people without a household.
+3. Make clean versions, and write down what you did.
+4. Join the tables.
+5. Use the weights.
+6. Compare household size, age and sex between areas.
+7. Compare school and literacy, and rank the areas.
+8. Look twice at the ranking.
+9. Write three sentences for the planner, with one chart.
+10. Ask and answer your own question.
 
 ## What to hand in
 
-- [ ] `profile.sql`, which runs from top to bottom without errors
-- [ ] `outputs/household_note.md`, two pages at most, with one table and one chart
-
-**Before you hand in,** open a fresh copy of `households.db` and run your whole script once. Your trainer will do the same.
+- [ ] `profile.sql`, with every gap filled, which runs from top to bottom without errors
+- [ ] `outputs/planner_note.md`, with three sentences
+- [ ] `outputs/chart.png`
 
 ## How it is marked
 
